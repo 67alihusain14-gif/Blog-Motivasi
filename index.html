@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Motivasi Harian - Blog Inspirasi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f9fafb;
+      color: #222;
+    }
+    header {
+      background: #1a237e;
+      padding: 20px 40px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-weight: 600;
+      font-size: 1.8rem;
+      cursor: default;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffca28;
+    }
+    .hero {
+      background: #3f51b5;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h2 {
+      font-weight: 600;
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .post-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .post-list li {
+      background: white;
+      margin-bottom: 25px;
+      padding: 20px 25px;
+      box-shadow: 0 3px 8px rgb(0 0 0 / 0.1);
+      border-radius: 6px;
+      transition: box-shadow 0.3s;
+    }
+    .post-list li:hover {
+      box-shadow: 0 6px 15px rgb(0 0 0 / 0.15);
+    }
+    .post-list h3 {
+      margin-top: 0;
+      font-weight: 600;
+      cursor: pointer;
+      color: #1a237e;
+    }
+    .post-list p {
+      margin: 10px 0 0;
+      line-height: 1.5;
+      color: #444;
+    }
+    footer {
+      background: #1a237e;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 60px;
+    }
+    /* Kontak */
+    .contact-form {
+      max-width: 500px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px 25px;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+    }
+    .contact-form h2 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      color: #1a237e;
+      font-weight: 600;
+      text-align: center;
+    }
+    .contact-form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #333;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+      resize: vertical;
+    }
+    .contact-form button {
+      background: #3f51b5;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      transition: background 0.3s;
+      font-weight: 600;
+    }
+    .contact-form button:hover {
+      background: #303f9f;
+    }
+    .success-message {
+      display: none;
+      padding: 15px;
+      background-color: #d4edda;
+      border: 1px solid #c3e6cb;
+      color: #155724;
+      margin-bottom: 20px;
+      border-radius: 5px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Motivasi Harian</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#blog">Blog</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Bangkit dan Raih Impianmu</h2>
+    <p>"Setiap hari adalah kesempatan baru untuk menjadi versi terbaik dari dirimu."</p>
+  </section>
+
+  <main>
+    <section id="blog">
+      <ul class="post-list">
+        <li>
+          <h3>Jangan Takut Gagal, Karena Itu Bagian dari Sukses</h3>
+          <p>Kegagalan bukan akhir, melainkan proses belajar yang membuatmu semakin kuat dan bijaksana. Yuk baca kisah inspiratifnya...</p>
+        </li>
+        <li>
+          <h3>Mulai Hari dengan Pikiran Positif</h3>
+          <p>Pikiran positif adalah kunci untuk membuka pintu keberhasilan. Pelajari cara menjaga mindset agar tetap optimis...</p>
+        </li>
+        <li>
+          <h3>Kekuatan Konsistensi dalam Mencapai Tujuan</h3>
+          <p>Tak ada yang instan, konsistensi adalah rahasia orang-orang sukses. Temukan tips memupuk kebiasaan baik yang tahan lama...</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="kontak" class="contact-form">
+      <h2>Hubungi Kami</h2>
+      <div class="success-message" id="successMessage">Pesan berhasil dikirim! Terima kasih sudah menghubungi kami.</div>
+      <form id="contactForm">
+        <label for="name">Nama</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Motivasi Harian. Semua hak cipta dilindungi.
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const successMessage = document.getElementById('successMessage');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      // Simulasi pengiriman form
+      successMessage.style.display = 'block';
+      form.reset();
+      setTimeout(() => {
+        successMessage.style.display = 'none';
+      }, 4000);
+    });
+  </script>
+</body>
+</html>
